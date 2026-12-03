@@ -1,0 +1,17 @@
+# Vendored Solana/Agave release. Too large for GitHub and not used by the CLI.
+solana-cli/
+*.tar.bz2
+
+# Rust / Anchor build output and caches
+target/
+.anchor/
+.cache/
+*.rs.bk
+
+# Node tooling sometimes created next to an Anchor app
+node_modules/
+dist/
+
+# OS metadata
+.DS_Store
+**/.DS_Store
